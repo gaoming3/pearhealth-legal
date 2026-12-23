@@ -8,62 +8,145 @@ lang: en
 
 [中文](../privacy/)
 
-We try to explain in plain language how Pear Health handles your information. If you have questions, feel free to write to us anytime.
+Effective date: December 23, 2026
+
+This policy explains what information Pear Health collects, how we use it, who processes it for us, how long we keep it, and the choices you have. The most important points first:
+
+- Your lab reports are uploaded only after you agree. We upload the **complete original**, and a third-party AI service, Anthropic, reads it.
+- Data from Apple Health is read only on your phone and is never uploaded.
+- The app has no ads, does not track you, and does not sell your data.
+- You can export your data and delete your account in the app.
 
 ## 1. Who we are
 
-Pear Health is an app that helps you organize and understand your lab reports. It is operated by Dolores Education Inc. We handle your information in accordance with applicable laws.
+Pear Health (雪梨健康) is an iPhone app that helps you organize and understand your lab reports. It is operated by Dolores Education Inc. ("we", "us").
 
 ## 2. What we collect
 
-- **Sign-in information**: you can use "Sign in with Apple" or sign in with an email code. With Apple, Apple gives us an account identifier; if you choose to share it, we also receive an email address, which may be Apple's relay email. With email, we keep the address you enter and send it a 6-digit code valid for 10 minutes; there is no password. Sign-in is handled by our identity provider, Supabase.
-- **Lab reports**: you can upload a PDF or a photo of a lab report. The original file is stored in private cloud storage. Recognition runs by default on your phone, and the recognized results (analyte name, value, unit, reference range, test date) are stored in our database. When on-device recognition is uncertain, the lab-table regions of the report are sent to our cloud AI provider for review after names, ID numbers and other personal details are automatically masked (see section 5).
-- **Supplement label photos**: label scanning is not available yet, and we do not collect label photos. We will update this policy before it becomes available.
-- **Plans and reminders**: plan data such as retest dates and reminder settings is stored in our database.
-- **Care circle**: you can invite family members or caregivers with an invite link that is valid for 72 hours. Invited people only see what you choose to share, and you can revoke access at any time.
+- **Sign-in information**: You can use Sign in with Apple or an email code. With Apple, we receive an account identifier and, if you choose to share it, an email address, which may be an Apple relay address. We store the authorization token Apple issues in encrypted form so that we can revoke it when you delete your account. With email, we store the address you enter. There is no password.
+- **Lab and checkup reports**: The original photos or PDFs you upload, and the markers, values, units, reference ranges, and test dates read from them and confirmed by you. An original may show personal details such as your name, date of birth, and the testing laboratory. These are uploaded with it.
+- **Food label photos**: Photos of packaged food labels that you take or choose from your library, and the product name, nutrition facts, and ingredients read from them.
+- **Scoring details**: The biological sex and the birth year and month you enter. We use them to match reference ranges, calculate reference scores, and estimate phenotypic age. Both are optional; without them, some scores can't be calculated. If you mark a report as taken during pregnancy, we store that too, because it affects reference ranges and scoring.
+- **Goals and protocols**: The health goals you choose, your protocols, check-ins, and retest dates. Records for the sleep, exercise, and eating habits stay on your phone.
+- **Family and Care Circle**: Family membership, invitation records, and the sharing scope you set.
+- **Subscription information**: Purchase and subscription status provided by the App Store. Apple handles payment, and we never see your card details.
+- **Usage records**: Records of actions such as signing in, giving consent, exporting, and deleting; usage counts; and in-app actions such as saving favorites.
+- **Service logs and crash information**: Our servers log request times, results, and error codes for troubleshooting. They do not log report contents. To prevent abuse, we limit the number of requests by IP address and email; the records used for this contain only hashes and are cleared regularly. The app contains no third-party crash reporting or analytics tools. If you allow analytics sharing with developers in iOS Settings, Apple may provide us with crash reports.
+
+We do not collect your location, contacts, or advertising identifier.
 
 ## 3. How we use it
 
-We use the above information only to provide the service: keeping your reports and recognized results, generating plans and reminders, and letting the people you invite see what you choose to share. We do not use this information for advertising.
+We use this information only to provide the service: to read and store your reports; show markers, scores, trends, and protocols; read food labels; share with family as you have set; confirm your subscription status; keep accounts secure; and answer your messages.
 
-## 4. Apple Health data
+Health information is sensitive personal information. We process it on the basis of your consent, which you can withdraw at any time.
 
-With your permission, Pear Health reads sleep, heart rate, and step count on your phone, solely for the "Today" view on the home screen. This data is **not uploaded to our servers**, not used for advertising, not sold, and not shared with any third party. You can turn it off anytime in iOS Settings → Health → Data Access & Devices.
+## 4. Cloud AI reading of lab reports
 
-## 5. Where it is stored and who processes it for us
+- **We ask first**: Before your first report upload, the app shows a separate page titled "Allow cloud reading of your report". Reports are uploaded only after you tap to allow it. If you don't allow it, your report is not uploaded and its values can't be read automatically.
+- **What is uploaded**: The complete original report. **We do not cover up your name, date of birth, or other details on it first.**
+- **Who reads it**: The original is uploaded to our servers over an encrypted connection and then given to Anthropic's Claude model to read the markers. We use this service through Anthropic's commercial API, and your reports are not used to train models.
+- **You check the results**: AI reading can make mistakes. Results are shown to you first and are added to your health record only after you confirm them.
+- **How to withdraw**: You can withdraw permission in Me → Privacy and sharing. After that, new reports are not uploaded. Reports you have already uploaded are kept, and you can delete them separately.
 
-- Lab report originals are stored in private cloud storage provided by Supabase, located in the eastern United States.
-- Our database is also hosted by Supabase in the eastern United States.
-- Backend services are hosted on Fly.io, located in the United States. All traffic between the app and our servers is encrypted over HTTPS.
-- Sign-in is handled by Apple and Supabase. Sign-in code emails are sent through Resend, which receives only the recipient address and the code email itself.
-- **Cloud AI review** (provided by Anthropic, United States): used only for lab report image recognition. When on-device recognition is uncertain, the app sends the lab-table regions of the report (with names, ID numbers and other personal details automatically masked) to Anthropic's Claude model for review and receives only the recognized results; Anthropic does not use this content to train models. By registering for and using Pear Health you agree to this processing (effective November 8, 2026). Supplement label photos and full-text cloud recognition of reports remain disabled; we will update this policy before enabling them.
+## 5. Food label scanning
 
-## 6. Your choices and rights
+- **We ask first**: Before your first scan, the app asks separately whether you allow label photos to be read. This permission is independent of the one for reports.
+- **How it works**: If you agree, the label photo is uploaded to our servers and given to Anthropic's Claude model to read the nutrition facts and ingredients. It is not used to train models.
+- **How long we keep it**: **Label photos and scan results are kept in your account until you delete your account.** Individual scans can't currently be deleted on their own in the app.
+- **Separate from your lab records**: A label photo is not a health report and is not added to your lab health record.
+- **How to turn it off**: You can withdraw permission in Me → Privacy and sharing. The app will then ask again before your next scan. Scans you have already saved are not deleted automatically. If you want earlier label photos deleted before you delete your account, write to [support@pearlab.ai](mailto:support@pearlab.ai).
 
-- **Export**: you can export all of your data inside the app (a ZIP file); the download link is valid for 15 minutes.
-- **Delete your account**: you can request account deletion inside the app. There is a 7-day cooling-off period during which you can cancel the request. After that, the account and its data are deleted.
-- **Withdraw consent**: you can contact us at any time to stop cloud review (recognition then runs only on your phone), revoke care circle invites, and turn off Apple Health access.
+## 6. Apple Health data
 
-## 7. How long we keep it
+The app reads the following five types of data only after you tap Connect Health and give permission:
 
-We keep your data until you delete your account. After deletion, for safety we retain operation logs (what action was performed and when, without report contents) for up to 400 days.
+- Steps
+- Exercise minutes
+- Resting heart rate
+- Sleep analysis
+- Workouts
 
-## 8. What we do not do
+We use them to show your everyday trends on Today and in habits.
 
-- We do not show ads;
-- We do not integrate third-party advertising or tracking SDKs;
-- We do not sell personal information.
+- The app only reads this data. It writes nothing to Apple Health.
+- This data is not uploaded to our servers or sent to any third-party AI.
+- We never use this data for advertising, marketing, tracking, or data trading.
 
-## 9. Minors
+You can turn off access at any time in iOS Settings → Privacy & Security → Health.
 
-Pear Health is intended for users aged 18 and above.
+## 7. Family and Care Circle sharing
 
-## 10. Changes to this policy
+- Family yearly members can invite relatives with a link that is valid for 72 hours.
+- Once an invitation is accepted, you and your family members can by default see each other's report values, changes, and daily protocols, and members who join later can see them too. The person who pays for the family subscription can also upload reports for members. The app explains this before you join, and you decide whether to accept.
+- On the Family page you can change what you share, stop sharing with someone, or leave the family at any time.
+- Pregnancy-related markers are not shared unless you turn that on separately.
 
-If this policy changes, we will update this page and the effective date.
+Please get your family member's consent before uploading a report for them.
 
-## 11. Contact us
+## 8. Who processes data for us, and where it is stored
 
-For privacy questions and deletion requests, email kova@pearlab.ai.
+We give the following providers only the information they need to do their work:
 
-Effective date: November 8, 2026
+| Provider | What they do | Information processed |
+|---|---|---|
+| Supabase | Sign-in, database, and file storage (eastern United States) | Account information, reports and markers, label photos, export files |
+| Fly.io | Runs our API and background tasks (eastern United States) | Data that passes through while the service runs |
+| Anthropic | AI reading (United States) | Original reports and food label photos uploaded with your consent |
+| Resend | Sends sign-in code emails | Recipient address and the code email |
+| Apple | Sign in with Apple and App Store subscriptions | Sign-in identifier, purchase and subscription status |
+
+These providers may process your data only to provide this service to you. By contract or under their terms, they must provide the same or equal protection of user data as stated in this Privacy Policy. Apple also handles your Apple Account and payment information under its own privacy policy.
+
+Original reports and label photos are encrypted in private storage, and all traffic between the app and our servers is encrypted.
+
+Our servers are in the United States. If you use Pear Health in mainland China or in any other country or region, your information, including the health information you upload, is transferred to the United States and stored and processed there.
+
+Beyond this, we disclose your information to others only when the law requires it.
+
+## 9. How long we keep it
+
+- **Lab reports**: The original and the markers read from it are kept until you delete that report or delete your account.
+- **Food labels**: Photos and scan results are kept until you delete your account.
+- **Export files**: The download link is valid for 15 minutes. The file is cleared after it expires.
+- **Other account data**: Kept until you delete your account.
+
+After you delete your account, we keep a small number of records, none of which contain report contents:
+
+- Action records (what was done and when), for up to 400 days, for security and auditing;
+- Subscription notices sent to us by Apple, kept only for as long as needed for reconciliation, refund verification, and abuse prevention.
+
+Any of your data in database backups is cleared when those backups expire.
+
+## 10. Your choices and rights
+
+- **View and correct**: You can view your reports in the app and correct recognized results and scoring details.
+- **Delete a report**: You can delete any single report.
+- **Export your data**: Me → Export my data creates a ZIP file with your data, including report records, markers, and protocols. The download link is valid for 15 minutes. The ZIP does not include the image or PDF files of your original reports, or your label photos.
+- **Withdraw consent**: In Privacy and sharing you can withdraw permission for report reading and for label reading separately. This does not affect processing already completed.
+- **Delete your account**: When you submit a request in Me → Delete account, you are signed out immediately and a 7-day cooling-off period begins. Sign in again the same way within 7 days to cancel. After that, we permanently delete your account data, original reports, and label photos, and revoke the Sign in with Apple authorization with Apple. The small number of records listed in section 9 are the exception.
+
+**Deleting your account does not cancel your App Store subscription.** Please cancel renewal yourself in Settings → Apple Account → Subscriptions.
+
+You can't sign in while your account is suspended after a refund. If you need your data exported or deleted during that time, write to [support@pearlab.ai](mailto:support@pearlab.ai).
+
+If you can't sign in for another reason, or want to exercise other rights you have under local law, also write to [support@pearlab.ai](mailto:support@pearlab.ai). To protect your data, we may need to verify your identity first. You can also complain to your local data protection authority.
+
+## 11. What we don't do
+
+- We don't show ads;
+- We don't read the advertising identifier (IDFA);
+- We don't track you across apps or websites;
+- We don't sell any personal information or health data.
+
+## 12. Minors
+
+Pear Health is only for adults aged 18 and over. Minors, please do not register or upload reports. If we learn that an account belongs to a minor, we will delete the account and its data.
+
+## 13. Changes to this policy
+
+If this policy changes, we will update this page and the effective date. If a change involves a new use of sensitive information, we will ask for your consent again in the app.
+
+## 14. Contact us
+
+For privacy questions, data requests, or complaints, write to [support@pearlab.ai](mailto:support@pearlab.ai).
