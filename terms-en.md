@@ -72,7 +72,8 @@ In other countries and regions, the price is the one the App Store shows in loca
 - **Managing and cancelling**: You can turn off auto-renewal at any time in Settings → Apple Account → Subscriptions. Your membership then continues until the end of the current period.
 - **Refunds**: Cancellations and refund requests are handled by Apple under App Store rules.
 - **After expiry**: If your subscription expires normally without renewal, you can still view the basic summary of reports you have imported and export your data. Marker explanations, trends, and protocols are locked again.
-- **After a refund**: Once Apple completes a refund, membership ends immediately. If you have no other active subscription, your account is signed out and suspended, and reports you have imported can't be viewed for the time being. Accounts of members who joined through your family membership and have no active subscription of their own are suspended in the same way. Access returns if you subscribe again or the refund is reversed. While your account is suspended, you can write to us to have your data exported or deleted.
+- **After a refund**: Once Apple completes a refund, membership ends immediately. If you have no other active subscription, your account is signed out and suspended, and reports you have imported can't be viewed for the time being. Accounts of members who joined through your family membership and have no active subscription of their own are suspended in the same way. While your account is suspended, you can write to us to have your data exported or deleted.
+- **Restoring a suspended account**: You can't sign in while your account is suspended, so you can't buy again in the app. Using the Apple Account that made the original purchase, resubscribe to Pear Health in Settings → Apple Account → Subscriptions. Once Apple confirms the subscription to us, your account is restored and you can sign in again. Family members who were suspended because of your refund are restored with you. Your account is also restored if the refund is reversed. If Pear Health isn't in your subscription list, or you still can't sign in after resubscribing, write to [support@pearlab.ai](mailto:support@pearlab.ai).
 - **Deleting your account does not cancel your subscription**: After you delete your Pear Health account, the App Store keeps charging you until you cancel in your Apple subscription settings.
 
 ## 8. Family and Care Circle
@@ -80,6 +81,7 @@ In other countries and regions, the price is the one the App Store shows in loca
 - The subscriber pays for the family yearly membership and can invite up to 2 family members, who receive the member features. These are Pear Health's own family seats and are not connected to Apple's Family Sharing.
 - After joining a family, members can by default see each other's report values, changes, and daily protocols, and the payer can upload reports for members. You can change what you share, stop sharing, or leave the family at any time.
 - When the family membership expires, member features and sharing between members are paused.
+- If the payer's account is suspended after a refund, family members who have no active subscription of their own are suspended too, and can't sign in or view their own reports during that time. See "After a refund" and "Restoring a suspended account" in section 7.
 - Please respect your family's privacy and do not pass on health information you see.
 
 ## 9. Apple Health data

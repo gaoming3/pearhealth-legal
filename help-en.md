@@ -63,7 +63,8 @@ Refunds are handled by Apple. Please request one through Apple's Report a Proble
 ## What happens after my subscription expires or is refunded?
 
 - **Normal expiry**: You can still view the basic summary of reports you have imported and export your data. Marker explanations, trends, and protocols are locked again.
-- **Completed refund**: Membership ends immediately. If you have no other active subscription, your account is signed out and suspended. The same applies to members who joined through your family membership and have no active subscription of their own. Access returns when you subscribe again. If you need your data exported or deleted, write to us.
+- **Completed refund**: Membership ends immediately. If you have no other active subscription, your account is signed out and suspended. The same applies to members who joined through your family membership and have no active subscription of their own. If you need your data exported or deleted, write to us.
+- **Restoring a suspended account**: You can't sign in while your account is suspended, so you can't buy again in the app. Using the Apple Account that made the original purchase, resubscribe to Pear Health in Settings → Apple Account → Subscriptions. Once Apple confirms the subscription to us, your account is restored, along with family members who were suspended because of your refund. If Pear Health isn't in your subscription list, or you still can't sign in after resubscribing, write to [support@pearlab.ai](mailto:support@pearlab.ai).
 
 ## What do the scores and phenotypic age mean?
 
@@ -76,6 +77,8 @@ If a marker is abnormal or you feel unwell, talk to a doctor. See our [Disclaime
 With a family yearly membership, you can send an invitation in Me → Family. The link is valid for 72 hours. Once a family member accepts, you can by default see each other's report values, changes, and daily protocols, and the payer can also upload reports for members.
 
 On the Family page you can change what you share, stop sharing with someone, or leave the family at any time. Pregnancy-related markers are not shared by default.
+
+Please note: if the payer's account is suspended after a refund, family members who have no active subscription of their own are suspended too. See "What happens after my subscription expires or is refunded?" above.
 
 ## Which Apple Health data does the app read?
 

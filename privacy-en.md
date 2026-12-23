@@ -15,7 +15,7 @@ This policy explains what information Pear Health collects, how we use it, who p
 - Your lab reports are uploaded only after you agree. We upload the **complete original**, and a third-party AI service, Anthropic, reads it.
 - Data from Apple Health is read only on your phone and is never uploaded.
 - The app has no ads, does not track you, and does not sell your data.
-- You can export your data at any time, and you can delete your account in the app.
+- You can export your data and delete your account in the app.
 
 ## 1. Who we are
 
@@ -53,9 +53,9 @@ Health information is sensitive personal information. We process it on the basis
 
 - **We ask first**: Before your first scan, the app asks separately whether you allow label photos to be read. This permission is independent of the one for reports.
 - **How it works**: If you agree, the label photo is uploaded to our servers and given to Anthropic's Claude model to read the nutrition facts and ingredients. It is not used to train models.
-- **How long we keep it**: **Label photos and scan results are kept in your account until you delete your account.** Individual scans can't currently be deleted on their own.
+- **How long we keep it**: **Label photos and scan results are kept in your account until you delete your account.** Individual scans can't currently be deleted on their own in the app.
 - **Separate from your lab records**: A label photo is not a health report and is not added to your lab health record.
-- **How to turn it off**: You can withdraw permission in Me → Privacy and sharing. The app will then ask again before your next scan.
+- **How to turn it off**: You can withdraw permission in Me → Privacy and sharing. The app will then ask again before your next scan. Scans you have already saved are not deleted automatically. If you want earlier label photos deleted before you delete your account, write to [support@pearlab.ai](mailto:support@pearlab.ai).
 
 ## 6. Apple Health data
 
@@ -96,6 +96,8 @@ We give the following providers only the information they need to do their work:
 | Resend | Sends sign-in code emails | Recipient address and the code email |
 | Apple | Sign in with Apple and App Store subscriptions | Sign-in identifier, purchase and subscription status |
 
+These providers may process your data only to provide this service to you. By contract or under their terms, they must provide the same or equal protection of user data as stated in this Privacy Policy. Apple also handles your Apple Account and payment information under its own privacy policy.
+
 Original reports and label photos are encrypted in private storage, and all traffic between the app and our servers is encrypted.
 
 Our servers are in the United States. If you use Pear Health in mainland China or in any other country or region, your information, including the health information you upload, is transferred to the United States and stored and processed there.
@@ -112,7 +114,7 @@ Beyond this, we disclose your information to others only when the law requires i
 After you delete your account, we keep a small number of records, none of which contain report contents:
 
 - Action records (what was done and when), for up to 400 days, for security and auditing;
-- Subscription notices sent to us by Apple, for reconciliation and refund handling.
+- Subscription notices sent to us by Apple, kept only for as long as needed for reconciliation, refund verification, and abuse prevention.
 
 Any of your data in database backups is cleared when those backups expire.
 
@@ -126,7 +128,9 @@ Any of your data in database backups is cleared when those backups expire.
 
 **Deleting your account does not cancel your App Store subscription.** Please cancel renewal yourself in Settings → Apple Account → Subscriptions.
 
-If you can't sign in, or want to exercise other rights you have under local law, write to [support@pearlab.ai](mailto:support@pearlab.ai). To protect your data, we may need to verify your identity first. You can also complain to your local data protection authority.
+You can't sign in while your account is suspended after a refund. If you need your data exported or deleted during that time, write to [support@pearlab.ai](mailto:support@pearlab.ai).
+
+If you can't sign in for another reason, or want to exercise other rights you have under local law, also write to [support@pearlab.ai](mailto:support@pearlab.ai). To protect your data, we may need to verify your identity first. You can also complain to your local data protection authority.
 
 ## 11. What we don't do
 
