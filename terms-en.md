@@ -8,76 +8,113 @@ lang: en
 
 [中文](../terms/)
 
-We try to explain in plain language what you and we each agree to when you use Pear Health. By registering for or using Pear Health, you agree to these terms. If you have questions, feel free to write to us anytime.
+Effective date: December 23, 2026
+
+These terms set out what you and we each agree to when you use Pear Health. By registering for or using Pear Health, you agree to them. Uploading lab reports and scanning food labels involve cloud AI reading, and the app asks for your consent to each separately.
 
 ## 1. Who we are
 
-Pear Health is an iOS app that helps you organize and understand your lab reports, operated by Dolores Education Inc. ("we"). You can upload a PDF or a photo of a lab report, and the app recognizes the results (analyte name, value, unit, reference range, test date), helps you organize them, track trends, and plan retests and reminders. You can also share selected content with family members or caregivers through an invite link (the "care circle"), read health articles and research summaries, and view supplement product information.
+Pear Health (雪梨健康) is an iPhone app operated by Dolores Education Inc. ("we", "us"). It helps you import and organize lab reports, understand your markers, and see changes, and it offers general lifestyle information for reference.
 
-## 2. Beta stage
+## 2. Not a medical service
 
-Pear Health is currently a beta distributed through Apple TestFlight. Features may change, pause, or be discontinued, and the service may contain errors or interruptions. We will try to give advance notice of important changes, but please understand the uncertainty that comes with a beta.
+Pear Health is **not a medical device** and does not provide medical services. We do not provide medical diagnoses, confirm disease risk, write prescriptions, or give treatment advice, and the app does not replace seeing a licensed physician.
 
-## 3. Not a medical service
+The overall score, body system scores, and phenotypic age are statistical and wellness information for reference. Recognized results and in-app content may be wrong; rely on your original report and your doctor's advice. In an emergency, call your local emergency number immediately. See our [Disclaimer](../disclaimer-en/) for details.
 
-Pear Health is **not a medical service**. We do not provide diagnosis, treatment, or prescriptions. Recognition results and in-app content are for organization and reference only and may be wrong; always rely on the original lab report and your doctor's advice. Please consult your doctor for any health decision; in an emergency, call your local emergency number. See our [Disclaimer](../disclaimer-en/) for details.
+## 3. Your account
 
-## 4. Your account
+- **Age**: The service is only for adults aged 18 and over.
+- **Sign-in**: You can use Sign in with Apple or an email code. There is no password.
+- **Account security**: Please keep your device, Apple Account, and email secure. If you notice someone using your account without permission, write to us promptly.
 
-- **Sign-in**: you can use "Sign in with Apple" or sign in with an email code. The code has 6 digits and is valid for 10 minutes; there is no password.
-- **Age**: the service is only for users aged 18 and above.
-- **Account security**: please keep your device and email account safe. You are responsible for activity under your account; if you notice unauthorized use, please write to us promptly.
+## 4. Your content
 
-## 5. Your content
+- **Your rights**: The reports, photos, and health data you upload remain yours.
+- **Your permission to us**: To provide the service, you allow us to store, process, and display this content, to give it to a third-party AI service to read once you have consented, and to share it with family members as you have set. We use this permission only to provide the service to you.
+- **Your assurance**: You have the right to upload this content. Before uploading someone else's report, you must have their consent.
+- **Prohibited content**: Do not upload anything unlawful or that infringes the rights of others.
 
-- **Your rights**: you keep all rights to your lab reports and health data.
-- **License to us**: to provide the service, you grant us a limited license to store, recognize, and display the content you upload, and to show the content you choose to share to your care circle members as you direct.
-- **Your warranty**: you confirm you have the right to upload this content; before uploading someone else's lab report, you must have their consent.
-- **Prohibited content**: do not upload anything unlawful or infringing.
+## 5. Cloud AI reading of lab reports
 
-## 6. Cloud AI review (important)
+- The app asks for your consent separately before your first upload. If you don't allow it, your report is not uploaded.
+- Once you agree, the **complete original** is uploaded to our servers and given to Anthropic, a third-party AI service, to read. This includes any name, date of birth, or other details printed on it. Your reports are not used to train models.
+- AI reading can make mistakes. Please check each value against the original before you confirm.
+- You can withdraw permission for future reading at any time in Me → Privacy and sharing.
 
-- Recognition runs by default on your phone. When on-device recognition is uncertain, the lab-table regions of the report are sent to our cloud AI provider, Anthropic (located in the United States), for review — **after names, ID numbers and other personal details are automatically masked** — and we only receive the recognized results back. Anthropic does not use this content to train models.
-- **By registering for and using Pear Health, you agree to this processing (effective November 8, 2026).**
-- You can write to us at any time to stop cloud review; after that, recognition runs only on your phone. See section 5 of the [Privacy Policy](../privacy-en/) for details.
+See the [Privacy Policy](../privacy-en/) for details.
 
-## 7. Apple Health data
+## 6. Food label scanning
 
-With your permission, Pear Health reads sleep, heart rate, and step count on your phone, solely for the "Today" view on the home screen. This data is **not uploaded to our servers**. You can turn it off anytime in iOS Settings → Health → Data Access & Devices.
+- The app asks for your consent separately before your first scan. The label photo is uploaded and given to Anthropic to read the nutrition facts and ingredients.
+- Label photos and scan results are kept in your account until you delete your account.
+- Each account can scan up to 30 times per day.
+- The current version does not offer an overall nutrition score. The app shows "Score not available yet".
+- Results may be incomplete or wrong. If you have a food allergy or dietary restriction, always rely on the text printed on the package.
 
-## 8. Payment
+## 7. Subscriptions and payment
 
-The beta is currently free. If paid features are introduced later, we will show the price clearly in the app; payment, renewal, and refunds are handled by Apple and subject to Apple's rules.
+Pear Health offers free features and auto-renewable yearly subscriptions sold through Apple In-App Purchase.
 
-## 9. Third-party content and intellectual property
+**Free features**: importing and confirming reports, viewing the report summary, daily status, the test checklist, and basic food label reading.
 
-- **Third-party content**: articles and research summaries in the app come from public sources, and supplement product information is for reference only; none of it is medical or purchasing advice. Third-party websites and merchants are responsible for themselves.
-- **Intellectual property**: the app, brand, interface, and content we write belong to us or our licensors. You may not copy, modify, reverse engineer, scrape, or resell them.
+**Member features**: plain-language explanations of each marker, trends across reports, and personalized daily protocols (reference suggestions for eating, exercise, sleep, and more).
 
-## 10. Acceptable use
+| Subscription | Length | Price | People |
+|---|---|---|---|
+| Individual yearly membership | 1 year | USD 59.99/year | 1 |
+| Family yearly membership | 1 year | USD 119.99/year | Up to 3, including the subscriber |
 
-You may not: interfere with or disrupt the service; bypass security measures; impersonate others; abuse the verification-code emails; or use the service for anything unlawful.
+In other countries and regions, the price is the one the App Store shows in local currency. The price on the purchase screen always applies.
 
-## 11. Data and privacy
+- **Charges**: Payment is charged to your Apple Account when you confirm the purchase.
+- **Auto-renewal**: Your subscription renews automatically and your Apple Account is charged unless you turn off auto-renewal at least 24 hours before the end of the current period.
+- **Managing and cancelling**: You can turn off auto-renewal at any time in Settings → Apple Account → Subscriptions. Your membership then continues until the end of the current period.
+- **Refunds**: Cancellations and refund requests are handled by Apple under App Store rules.
+- **After expiry**: If your subscription expires normally without renewal, you can still view the basic summary of reports you have imported and export your data. Marker explanations, trends, and protocols are locked again.
+- **After a refund**: Once Apple completes a refund, membership ends immediately. If you have no other active subscription, your account is signed out and suspended, and reports you have imported can't be viewed for the time being. Accounts of members who joined through your family membership and have no active subscription of their own are suspended in the same way. Access returns if you subscribe again or the refund is reversed. While your account is suspended, you can write to us to have your data exported or deleted.
+- **Deleting your account does not cancel your subscription**: After you delete your Pear Health account, the App Store keeps charging you until you cancel in your Apple subscription settings.
 
-How we handle your information is governed by the [Privacy Policy](../privacy-en/), including exporting your data (a ZIP file), deleting your account (with a 7-day cooling-off period), and withdrawing consent.
+## 8. Family and Care Circle
 
-## 12. Termination
+- The subscriber pays for the family yearly membership and can invite up to 2 family members, who receive the member features. These are Pear Health's own family seats and are not connected to Apple's Family Sharing.
+- After joining a family, members can by default see each other's report values, changes, and daily protocols, and the payer can upload reports for members. You can change what you share, stop sharing, or leave the family at any time.
+- When the family membership expires, member features and sharing between members are paused.
+- Please respect your family's privacy and do not pass on health information you see.
 
-- You can request account deletion inside the app at any time.
-- If you breach these terms, we may suspend or terminate your account.
-- The beta may be taken offline entirely; we will try to give advance notice.
+## 9. Apple Health data
 
-## 13. Disclaimers and limitation of liability
+With your permission, the app reads steps, exercise minutes, resting heart rate, sleep analysis, and workouts for Today and habits. It only reads, never writes, and does not upload this data to our servers.
 
-- The service is provided "as is"; we do not guarantee it is error-free or uninterrupted.
-- To the maximum extent permitted by law, we are not liable for indirect, incidental, or consequential damages.
-- Our total liability to you is limited to the amount you paid us in the past 12 months; since the beta is free, the limit is USD 100.
+## 10. Third-party content and intellectual property
 
-## 14. Disputes, changes to these terms, and contact
+- **Third-party content**: Articles and research cited in the app come from public sources and are for reference only. External websites are the responsibility of their operators.
+- **Intellectual property**: The app, brand, interface, and content we write belong to us or our licensors. Without permission, you may not copy, modify, scrape, resell, or reverse engineer them, except where the law allows it.
 
-- **Disputes**: if a dispute arises, please write to us first so we can try to resolve it together.
-- **Changes**: if these terms change, we will update this page and the effective date; significant changes will be flagged in the app.
-- **Contact**: for any questions, email kova@pearlab.ai.
+## 11. Acceptable use
 
-Effective date: November 8, 2026
+You may not interfere with or disrupt the service, bypass security measures or usage limits, impersonate others, abuse verification code emails, or use the service for anything unlawful.
+
+## 12. Data and privacy
+
+The [Privacy Policy](../privacy-en/) governs how we handle your information. You can export your data or delete your account under Me.
+
+## 13. Changes to the service and termination
+
+- You can stop using the service or delete your account in the app at any time. A 7-day cooling-off period follows, during which you can cancel the deletion by signing in again the same way.
+- We may change or discontinue some features. We will try to give advance notice of significant changes.
+- If you seriously breach these terms, we may suspend or terminate your account.
+
+## 14. Disclaimers and limitation of liability
+
+- The service is provided "as is". We work to keep it stable and accurate, but we do not guarantee that it will be error-free or uninterrupted.
+- To the maximum extent permitted by law, we are not liable for indirect, incidental, or consequential losses.
+- To the maximum extent permitted by law, our total liability to you is limited to the amount you paid for Pear Health in the past 12 months, or USD 100 if you have paid nothing.
+- Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, or affects your legal rights as a consumer.
+
+## 15. Disputes, changes to these terms, and contact
+
+- **Disputes**: If there is a dispute, please write to us first and we will do our best to resolve it with you. This does not affect other remedies available to you by law.
+- **Changes**: If these terms change, we will update this page and the effective date. Significant changes will be flagged in the app.
+- **Apple**: These terms are between you and us. Apple is not a party to them and is not responsible for the app's content or customer support.
+- **Contact**: For any questions, write to [support@pearlab.ai](mailto:support@pearlab.ai).
