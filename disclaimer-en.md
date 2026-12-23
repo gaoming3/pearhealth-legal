@@ -14,7 +14,7 @@ Pear Health helps you organize and understand your lab reports, and offers gener
 
 ## 1. Not a medical device, and not a substitute for a doctor
 
-Pear Health is **not a medical device**. It does not provide medical diagnoses, confirm disease risk, write prescriptions, or give treatment advice, and it does not replace seeing a licensed physician.
+Pear Health is **not a medical device**. It does not provide a medical diagnosis, confirm disease risk, write prescriptions, or give treatment advice, and it does not replace seeing a licensed physician.
 
 Please do not delay seeking care because of anything in the app, and do not start, stop, or change medication or treatment on your own.
 
@@ -26,6 +26,12 @@ Please do not delay seeking care because of anything in the app, and do not star
 
 Reference: [Levine et al. (2018), Aging](https://pubmed.ncbi.nlm.nih.gov/29676998/).
 
+**About changes between tests.** Lab results vary naturally, even in the same person, and the measurement itself also varies. We use a reference change value (RCV, calculated with a 95% range) to estimate whether the difference between two results is larger than that usual variation. Two results can be compared directly only if they come from the same laboratory and the same test method.
+
+A difference larger than usual variation does not show that your health has improved or worsened, or that any habit or treatment has worked. A difference within usual variation does not mean a result is normal. When the app calls a change "better", it means only that the number is closer to the reference range. This describes your records only. It is not a diagnosis, and it does not replace a doctor's judgment.
+
+Reference: [Westgard Biological Variation Database](https://westgard.com/clia-a-quality/quality-requirements/biodatabase1.html).
+
 ## 3. Recognized results may be wrong
 
 - Lab reports and food labels are read by AI, which can miss things or make mistakes. Check the results against the original, and rely on the original.
@@ -36,8 +42,9 @@ Reference: [Levine et al. (2018), Aging](https://pubmed.ncbi.nlm.nih.gov/2967699
 
 - If you feel unwell, have an abnormal result, or have questions about your results, talk to a doctor.
 - If you are pregnant or breastfeeding, have a chronic condition, or take medication, talk to a doctor before following suggestions in the app.
+- The safety questions only leave out some habit suggestions based on your answers or, where relevant, remind you to talk to a doctor first. That does not mean the remaining suggestions are right for you, or medically safe for your condition.
 - **In an emergency, call your local emergency number immediately.**
 
 ## 5. Contact us
 
-If you have questions, write to [support@pearlab.ai](mailto:support@pearlab.ai). This address does not provide medical advice or handle emergencies.
+If you have questions, write to [support@pearlab.ai](mailto:support@pearlab.ai). This address does not answer medical questions or handle emergencies.
