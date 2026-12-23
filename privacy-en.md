@@ -33,11 +33,19 @@ Pear Health (雪梨健康) is an iPhone app that helps you organize and understa
 - **Usage records**: Records of actions such as signing in, giving consent, exporting, and deleting; usage counts; and in-app actions such as saving favorites.
 - **Service logs and crash information**: Our servers log request times, results, and error codes for troubleshooting. They do not log report contents. To prevent abuse, we limit the number of requests by IP address and email; the records used for this contain only hashes and are cleared regularly. The app contains no third-party crash reporting or analytics tools. If you allow analytics sharing with developers in iOS Settings, Apple may provide us with crash reports.
 
+**On-device safety questions.** In versions that offer this feature, you can answer six questions: whether you are pregnant, whether you take insulin or medicine to lower blood sugar, whether you take medicine to lower cholesterol, whether you often snore loudly or wake up gasping, whether you have had trouble falling asleep for a long time, and whether you have ever had an eating disorder.
+
+- **Why we ask**: Your answers are used only on your phone, to leave out habit suggestions that may not suit you, and, where relevant, to remind you to talk to a doctor first, and for nothing else.
+- **Optional**: You can skip any question. If you don't answer all of them, some habits may not be suggested.
+- **Change them anytime**: You can reopen the questions from the habit card at any time and change or clear any answer.
+- **Where they are kept**: Your answers stay on this device. They are not uploaded to our servers, sent to any third-party AI, or shown to members of your care circle. They are not included in iCloud or device backups, and they are removed if you delete the app.
+- **When they are deleted**: If you do any of the following on this device, your answers are deleted at the same time: clear your habit records, sign out, switch to another account, or submit a request to delete your account. If your sign-in only expires, the answers stay on this device and reappear when you sign in again with the same account. Deleting your account from another device does not erase answers saved on this device; to remove them, delete the app on this device.
+
 We do not collect your location, contacts, or advertising identifier.
 
 ## 3. How we use it
 
-We use this information only to provide the service: to read and store your reports; show markers, scores, trends, and protocols; read food labels; share with family as you have set; confirm your subscription status; keep accounts secure; and answer your messages.
+We use this information only to provide the service: to read and store your reports; show markers, scores, trends, and protocols; read food labels; share with family as you have set; confirm your subscription status; keep accounts secure; and answer your messages. In versions that offer this feature, we also pick habit suggestions on your phone and use your answers to the safety questions to leave out suggestions that may not suit you or, where relevant, to remind you to talk to a doctor first.
 
 Health information is sensitive personal information. We process it on the basis of your consent, which you can withdraw at any time.
 
@@ -67,13 +75,15 @@ The app reads the following five types of data only after you tap Connect Health
 - Sleep analysis
 - Workouts
 
-We use them to show your everyday trends on Today and in habits.
+We use them to show your everyday trends on Today and in habits, and for the habit suggestions described below.
 
 - The app only reads this data. It writes nothing to Apple Health.
 - This data is not uploaded to our servers or sent to any third-party AI.
 - We never use this data for advertising, marketing, tracking, or data trading.
 
-You can turn off access at any time in iOS Settings → Privacy & Security → Health.
+**Habit suggestions made on your phone.** On your phone, in versions that offer this feature, the app looks at your lab results together with the step, exercise minute, resting heart rate, sleep, and workout records in Apple Health, and picks one suggestion from a fixed set of habits. Neither that Apple Health data nor the resulting suggestion is uploaded to our servers, sent to any third-party AI, or shared with members of your care circle. The check-ins and answers you add for that suggestion are kept and deleted in the same way as your answers to the safety questions. Your lab results themselves are still handled as described in sections 4 and 7.
+
+You can turn off access at any time in iOS Settings → Privacy & Security → Health. The app keeps working, but it no longer shows trends from Apple Health, and habit suggestions no longer take that data into account. They are based only on your lab results and the answers you give in the app.
 
 ## 7. Family and Care Circle sharing
 
